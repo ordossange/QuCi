@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+
+    <!-- Letter O of ordossange drawn as a magnifier lens -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5.5"
+        android:fillColor="#00000000"
+        android:pathData="M52,52m-16.5,0a16.5,16.5 0 1,1 33,0a16.5,16.5 0 1,1 -33,0" />
+
+    <!-- lens handle, tilted to the lower right -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M64,63.5L74.5,74" />
+
+    <!-- text lines being grabbed inside the lens -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M44.5,47h15 M44.5,53h15 M44.5,59h9" />
+
+    <!-- captured word spark: small bar breaking out of the lens -->
+    <path
+        android:strokeColor="#B3FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M77.5,34.5h6 M80.5,31.5v6" />
+</vector>
