@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#000000</color>
+
+    <color name="ios_primary">#0A84FF</color>
+    <color name="ios_on_primary">#FFFFFF</color>
+    <color name="ios_primary_container">#123A5E</color>
+    <color name="ios_on_primary_container">#D8ECFF</color>
+
+    <color name="ios_secondary">#30D158</color>
+    <color name="ios_on_secondary">#00220E</color>
+    <color name="ios_secondary_container">#123A22</color>
+    <color name="ios_on_secondary_container">#C9F7D6</color>
+
+    <color name="ios_background">#000000</color>
+    <color name="ios_surface">#1C1C1E</color>
+    <color name="ios_surface_low">#101014</color>
+    <color name="ios_surface_high">#2C2C2E</color>
+    <color name="ios_on_surface">#F2F2F7</color>
+    <color name="ios_on_surface_variant">#AEAEB2</color>
+    <color name="ios_outline">#545458</color>
+    <color name="ios_outline_variant">#38383A</color>
+</resources>
