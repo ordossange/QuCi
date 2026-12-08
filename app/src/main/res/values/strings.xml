@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">取词</string>
+    <string name="intent_extract_text">Extract text</string>
+    <string name="tile_label">OCR screenshot</string>
+
+    <string name="home_subtitle">Recognition and translation run on this device — no Google services. Internet is only used to download language packs.</string>
+    <string name="home_hint">Share any image to TextGrab, or add the \"OCR screenshot\" tile to quick settings: tap the tile, select the text.</string>
+    <string name="pick_image">Choose image</string>
+    <string name="camera">Camera</string>
+    <string name="shortcut_camera_long">Grab text with camera</string>
+    <string name="camera_shutter">Take photo</string>
+    <string name="camera_torch">Flashlight</string>
+    <string name="camera_permission_denied">Camera access is needed to take a photo</string>
+    <string name="camera_failed">Could not take the photo</string>
+    <string name="camera_exposure">Exposure</string>
+
+    <string name="back">Back</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="share">Share</string>
+    <string name="select_all_short">All</string>
+    <string name="search_web">Search the web</string>
+    <string name="view_as_text">View as text</string>
+    <string name="recognized_text">Recognized text</string>
+    <string name="char_count">%1$d characters</string>
+    <string name="qr_code">QR code</string>
+    <string name="open">Open</string>
+    <string name="translate">Translate</string>
+    <string name="translate_to">Translate to</string>
+    <string name="show_original">Show original</string>
+    <string name="translated_from">%1$s → %2$s</string>
+    <string name="change_language">Change</string>
+    <string name="already_in_language">Text is already in %1$s</string>
+    <string name="downloading_models">Downloading language models (about 30 MB per language, only once)…</string>
+    <string name="translation_failed">Translation failed. %1$s</string>
+
+    <string name="set_as_assistant">Set as assistant app</string>
+    <string name="adb_label">Capture the screen via adb</string>
+    <string name="adb_copy">Copy adb capture command</string>
+    <string name="adb_camera_label">Open the camera via adb</string>
+    <string name="adb_camera_copy">Copy adb camera command</string>
+    <string name="capture_failed">Screen capture failed</string>
+
+    <string name="no_text_found">No text found in this image</string>
+    <string name="load_failed">Could not open image. Try another image.</string>
+
+    <string name="home_tagline">Select, copy and translate text from any image</string>
+    <string name="section_setup">Setup</string>
+    <string name="section_translation">Translation</string>
+    <string name="section_more">Tips &amp; advanced</string>
+    <string name="set_as_assistant_summary">Grab text with the assistant gesture</string>
+    <string name="language_packs">Language packs</string>
+    <string name="live_translate">Live translation</string>
+    <string name="live_translate_summary">Keep a floating orb on screen; one tap translates the screen and pins the text over the original</string>
+    <string name="live_channel">Live translation</string>
+    <string name="live_active">Tap the floating orb to translate or dismiss</string>
+    <string name="big_bang">Big Bang grab</string>
+    <string name="big_bang_summary">Tap the floating orb, then tap the text you want to explode</string>
+    <string name="big_bang_channel">Big Bang</string>
+    <string name="big_bang_active">Tap the orb to grab the current screen</string>
+    <string name="big_bang_tap_hint">Tap the text you want to explode</string>
+    <string name="big_bang_selected_empty">Tap words to build your selection</string>
+    <string name="big_bang_selected_label">当前已选词：</string>
+    <string name="big_bang_clear">Clear</string>
+    <string name="big_bang_select_all">Select all</string>
+    <string name="big_bang_invert">Invert</string>
+    <string name="ocr_settings_title">Recognition settings</string>
+    <string name="ocr_settings_summary">OCR whitelist and floating orb appearance</string>
+    <string name="ocr_mode_auto">Smart mode (recommended): node text first, then OCR</string>
+    <string name="ocr_mode_force">Always full-screen OCR</string>
+    <string name="orb_appearance">Floating orb appearance</string>
+    <string name="orb_size">Size</string>
+    <string name="orb_opacity">Opacity</string>
+    <string name="orb_snap">Snap to screen edge after dragging</string>
+    <string name="ocr_whitelist_apps">Apps forced to full-screen OCR</string>
+    <string name="ocr_app_search_hint">Search apps</string>
+    <string name="ocr_whitelist_empty">No matching apps</string>
+    <string name="bubble_close_hint">Long-press the orb for options</string>
+    <string name="bubble_closed">Floating orb closed</string>
+    <string name="orb_menu_home">Go to main screen</string>
+    <string name="orb_menu_close">Close floating orb</string>
+    <string name="ocr_timed_out">Text recognition timed out</string>
+    <string name="big_bang_failed">Big Bang grab failed: %1$s</string>
+    <string name="language_packs_summary">%1$d installed · works offline</string>
+    <string name="language_packs_hint">Each pack is about 30 MB and works offline once installed. Tap a language to translate into it.</string>
+    <string name="language_downloaded">Installed</string>
+    <string name="language_not_downloaded">Not installed · ~30 MB</string>
+    <string name="language_built_in">Built in</string>
+    <string name="language_downloading">Downloading…</string>
+    <string name="language_download">Download</string>
+    <string name="language_delete">Delete</string>
+    <string name="language_delete_confirm">Delete the %1$s language pack?</string>
+    <string name="language_download_failed">Download failed. Check your connection and try again.</string>
+
+    <string name="engine_title">Translation engine</string>
+    <string name="engine_hint">Choose what does the translating. The built-in engine runs on this device; the others send the recognized text to a service you configure with your own API key.</string>
+    <string name="engine_on_device">On-device (ML Kit)</string>
+    <string name="engine_on_device_summary">Free, private, works offline. Translates sentence by sentence. May not translate as well as the cloud engines.</string>
+    <string name="engine_deepl">DeepL</string>
+    <string name="engine_deepl_summary">Natural wording, strong on European languages. Needs a DeepL API key.</string>
+    <string name="engine_google">Google Cloud Translation</string>
+    <string name="engine_google_summary">The widest language coverage. Needs a Google Cloud API key.</string>
+    <string name="engine_openai">LLM (custom / OpenAI-compatible)</string>
+    <string name="engine_openai_summary">Translates the whole screen at once, so wording stays consistent. OpenAI, Gemini, DeepSeek, OpenRouter, Groq, Mistral, Together, a local Ollama or LM Studio — or any other endpoint you type in.</string>
+    <string name="engine_anthropic">Claude (Anthropic)</string>
+    <string name="engine_anthropic_summary">Translates the whole screen at once; good with interface wording and short labels.</string>
+    <string name="engine_offline">Works offline</string>
+    <string name="engine_configured">Ready</string>
+    <string name="engine_not_configured">Needs an API key</string>
+    <string name="engine_configure">Configure</string>
+    <string name="engine_key">API key</string>
+    <string name="engine_model">Model</string>
+    <string name="engine_endpoint">API endpoint</string>
+    <string name="engine_endpoint_auto">Chosen automatically from the key</string>
+    <string name="engine_test">Test</string>
+    <string name="engine_testing">Testing…</string>
+    <string name="engine_test_ok">Works: %1$s</string>
+    <string name="engine_test_failed">Test failed: %1$s</string>
+    <string name="engine_save">Save</string>
+    <string name="engine_clear">Remove</string>
+    <string name="engine_privacy">Text you translate leaves this device and is sent to the service above.</string>
+    <string name="engine_needs_key">%1$s needs an API key. Set it up under Translation engine.</string>
+    <string name="engine_key_help_deepl">Create a key at deepl.com/pro-api — the free tier allows 500,000 characters a month. Free keys end in “:fx”.</string>
+    <string name="engine_key_help_google">Enable the Cloud Translation API in Google Cloud and create an API key. Billed per character.</string>
+    <string name="engine_key_help_openai">Works with any service that speaks OpenAI\'s /chat/completions API. Tap a preset, or type your own endpoint and model name. A server running on this device (Ollama, LM Studio) needs no key.</string>
+    <string name="engine_key_help_anthropic">Create a key at console.anthropic.com. A small, fast model is plenty for translation.</string>
+    <string name="engine_row_summary_cloud">%1$s · your API key</string>
+    <string name="a11y_setup">Turn on screen capture</string>
+    <string name="a11y_setup_summary">Enable TextGrab under accessibility so the tile can capture the screen</string>
+    <string name="a11y_label">TextGrab screen capture</string>
+    <string name="a11y_description">Takes a screenshot when you tap the tile or use the assistant gesture, and keeps TextGrab running so captures open instantly. It receives no accessibility events, does not read window content and does not observe your input.</string>
+    <string name="a11y_not_ready">Screen capture is off: enable 取词 in system Accessibility settings</string>
+    <string name="projection_channel">Screen capture</string>
+    <string name="projection_active">Screen capture is ready</string>
+    <string name="projection_active_summary">Tap the tile to read text from the screen</string>
+    <string name="projection_stop">Stop</string>
+    <string name="region_search_text">Search text</string>
+    <string name="region_search_image">Search with %1$s</string>
+    <string name="region_search_image_any">Search image</string>
+    <string name="save">Save</string>
+    <string name="region_saved">Saved to Pictures</string>
+    <string name="region_save_failed">Could not save the image</string>
+    <string name="section_about">About &amp; developers</string>
+    <string name="about_summary">Authors, release history and license</string>
+    <string name="about">About TextGrab</string>
+    <string name="about_subtitle">Credits, release history and license</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_release_date" translatable="false">2026-12-08</string>
+    <string name="about_original_author">Original author</string>
+    <string name="about_original_name">Ahmet Can Arslan</string>
+    <string name="about_original_handle">GitHub · AhmetCanArslan</string>
+    <string name="about_original_note">Based on notune/TextGrab by Noah</string>
+    <string name="about_developer">Developer</string>
+    <string name="about_developer_name">ordossange</string>
+    <string name="about_developer_handle">Local release maintainer</string>
+    <string name="about_developer_note">Chinese localization and feature extensions</string>
+    <string name="about_release_history">Release history</string>
+    <string name="about_my_release">Local release · 3.2.1-ordossange (2026-12-08)</string>
+    <string-array name="about_my_changes">
+        <item>Big Bang word page reworked: tap selects the word under the finger, drag keeps selecting across rows, with invert/select-all/clear actions and "explode again" (fast vertical swipe pulls the neighbouring paragraph).</item>
+        <item>Big Bang now prefers exact text from the accessibility node tree (natural order, zero OCR mistakes) and falls back to OCR for image-only content; tall paragraphs are split into lines using OCR geometry.</item>
+        <item>Floating orbs gained a long-press menu (go to main screen / close orb) and a white outline for better visibility.</item>
+        <item>All copy actions always show a "copied" confirmation, covering Android 13+ where the system clipboard bubble is unreliable.</item>
+        <item>After camera capture or viewing a picked image, pressing back now returns to the main screen instead of closing the app.</item>
+        <item>About page gained a credits entry listing the original authors and Big Bang concept sources.</item>
+        <item>Preview overlay scrim lightened so captured text stays readable in dark mode; OCR timeouts and failures now show clear messages.</item>
+        <item>Renamed the app to 取词.</item>
+        <item>Redesigned the launcher icon: the letter O of ordossange drawn as a magnifier lens grabbing text over a gradient background.</item>
+        <item>Changed the version from 3.2 to 3.2.1-ordossange so this fork is clearly distinguishable from the upstream 3.2 release.</item>
+        <item>Added Big Bang grab: a home entry starts a floating orb; after capture, tap the text you want to explode.</item>
+        <item>Added jieba Chinese word segmentation so captured text is split into selectable word chips.</item>
+        <item>Added an About &amp; Developers page listing the original author, developer, release history, license and feature comparison.</item>
+        <item>Redesigned the whole UI in iOS style: blue accents, grouped rounded cards, unified buttons/titles and full dark mode support.</item>
+        <item>Removed the Support/donation entry from the home screen: no more tipping button or external donation page.</item>
+        <item>Added live floating translation: a persistent orb captures the current screen, translates it and pins the result over the original.</item>
+        <item>Added overlay permission guidance on the home screen so the floating orb can be enabled directly.</item>
+        <item>Added a complete Chinese (zh-CN) interface for home, selection, translation, settings, errors and accessibility.</item>
+        <item>Added Chinese (zh-CN) resources to localeFilters so Chinese text is packaged into the APK.</item>
+        <item>Improved the selection scrim with alpha and animation for clearer selected text and smoother long-press dragging.</item>
+        <item>Localized error messages for translation engines, image loading and language packs instead of exposing raw English exceptions.</item>
+        <item>Unified network and translation error handling so non-2xx responses produce clear messages instead of empty or vague results.</item>
+        <item>Show language names in the current system language instead of fixed English labels.</item>
+        <item>Fixed engine test failures to show one consistent, friendly error message.</item>
+    </string-array>
+    <string name="about_original_release">Upstream release · 3.2</string>
+    <string-array name="about_original_features">
+        <item>Screen OCR from the quick tile or assistant gesture, fully on device.</item>
+        <item>Text from images: share an image to TextGrab or pick one from the gallery.</item>
+        <item>Camera text capture with flash, exposure control and tap to focus.</item>
+        <item>In-place translation with on-device ML Kit plus DeepL, Google Cloud, OpenAI-compatible LLM and Claude engines.</item>
+        <item>Multilingual recognition for Latin script, Chinese, Japanese, Korean, Arabic and Cyrillic; Arabic and Cyrillic use Tesseract.</item>
+        <item>QR code detection: outlined codes can be read, copied, opened or searched.</item>
+        <item>Region capture with save, share and search through the chosen app.</item>
+        <item>Text selection by tap or long-press drag with copy, share and search actions.</item>
+        <item>Shortcuts: long-press the app icon for the camera and use the quick tile for one-tap capture.</item>
+        <item>Privacy-first and ad-free: recognition is on device by default, captures are not saved unless you save a region, and Google Play services are not required.</item>
+    </string-array>
+    <string name="about_license">License</string>
+    <string name="about_source">Source</string>
+    <string name="about_history">History</string>
+    <string name="about_feedback">Feedback</string>
+    <string name="about_credits">Credits</string>
+    <string-array name="about_credits_list">
+        <item>Original author: AhmetCanArslan — creator of the upstream TextGrab project.</item>
+        <item>Co-author: Noah (notune) — co-copyright holder of the upstream project.</item>
+        <item>Big Bang concept: Smartisan OS (Smartisan Tech) and its open-source BigBang project.</item>
+        <item>Interaction reference: Nova Text (CashewTeam/BigBang_NovaText), the community BigBang reforge.</item>
+    </string-array>
+    <string name="about_license_message">TextGrab is MIT licensed. Copyright (c) 2026 Noah (notune) and AhmetCanArslan. Bundled ML Kit SDKs and models are proprietary Google software used under the ML Kit Terms of Service.</string>
+    <string name="about_close">Close</string>
+    <string name="about_footer">Copyright © 2026 Ahmet Can Arslan · ordossange</string>
+    <string name="about_project_url" translatable="false">https://github.com/AhmetCanArslan/TextGrab</string>
+    <string name="about_issues_url" translatable="false">https://github.com/AhmetCanArslan/TextGrab/issues</string>
+    <string name="color_tap_to_copy">Tap to copy</string>
+    <string name="color_pick">Pick color</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_network">Network error. Check your connection and try again.</string>
+    <string name="error_invalid_endpoint">Invalid API endpoint: %1$s</string>
+    <string name="error_http_400">Request rejected</string>
+    <string name="error_http_401">API key rejected</string>
+    <string name="error_http_404">Endpoint not found</string>
+    <string name="error_http_413">Too much text for one request</string>
+    <string name="error_http_429">Rate limit or quota reached</string>
+    <string name="error_http_456">Translation quota exhausted</string>
+    <string name="error_http_5xx">The service is having trouble</string>
+    <string name="error_http">%1$s (%2$d)</string>
+    <string name="error_deepl_no_translation">DeepL returned no translations</string>
+    <string name="error_google_no_translation">Google Translation returned no translations</string>
+    <string name="error_deepl_target">DeepL cannot translate into %1$s</string>
+    <string name="error_empty_answer">The model returned an empty answer. Try again.</string>
+    <string name="error_image_open">Cannot open image</string>
+    <string name="error_image_decode">Cannot decode image</string>
+</resources>
