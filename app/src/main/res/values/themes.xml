@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.TextGrab" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/ios_background</item>
+        <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
+        <item name="android:colorBackground">@color/ios_background</item>
+
+        <item name="colorPrimary">@color/ios_primary</item>
+        <item name="colorOnPrimary">@color/ios_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ios_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ios_on_primary_container</item>
+        <item name="colorSecondary">@color/ios_secondary</item>
+        <item name="colorOnSecondary">@color/ios_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/ios_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ios_on_secondary_container</item>
+
+        <item name="colorSurface">@color/ios_surface</item>
+        <item name="colorSurfaceVariant">@color/ios_surface_low</item>
+        <item name="colorOnSurface">@color/ios_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/ios_on_surface_variant</item>
+        <item name="colorOutline">@color/ios_outline</item>
+        <item name="colorOutlineVariant">@color/ios_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/ios_background</item>
+        <item name="colorSurfaceContainerLow">@color/ios_surface_low</item>
+        <item name="colorSurfaceContainer">@color/ios_surface_low</item>
+        <item name="colorSurfaceContainerHigh">@color/ios_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/ios_surface_high</item>
+
+        <item name="shapeAppearanceCornerExtraSmall">@style/ShapeAppearance.TextGrab.Small</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.TextGrab.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.TextGrab.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.TextGrab.Medium</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.TextGrab.Large</item>
+
+        <item name="materialButtonStyle">@style/Widget.TextGrab.Button</item>
+        <item name="materialButtonTonalStyle">@style/Widget.TextGrab.Button.Tonal</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.TextGrab.Button.Outlined</item>
+    </style>
+
+    <style name="ShapeAppearance.TextGrab.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="ShapeAppearance.TextGrab.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ShapeAppearance.TextGrab.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="TextAppearance.TextGrab.ToolbarTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.TextGrab.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.TextGrab.ToolbarTitle</item>
+        <item name="navigationIconTint">?attr/colorPrimary</item>
+        <item name="background">?attr/colorSurface</item>
+    </style>
+
+    <style name="Widget.TextGrab.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="iconTint">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="Widget.TextGrab.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">?attr/colorPrimaryContainer</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.TextGrab.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.TextGrab.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="strokeColor">?attr/colorOutline</item>
+    </style>
+
+    <style name="Theme.TextGrab.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/window_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
+        <item name="android:windowDisablePreview">@bool/disable_starting_window</item>
+        <item name="postSplashScreenTheme">@style/Theme.TextGrab</item>
+    </style>
+
+    <style name="Theme.TextGrab.Camera">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@android:color/black</item>
+    </style>
+
+    <style name="HomeSectionHeader" parent="Widget.Material3.TextView.ListItem.Overline">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/section_top</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodySmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ListItemCard" parent="Widget.Material3.ListItemCardView.Segmented">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="ListItemRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/list_row_min_height</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="ListItemLeadingIcon" parent="Widget.Material3.ImageView.ListItem.LeadingIcon">
+        <item name="android:layout_width">@dimen/list_icon</item>
+        <item name="android:layout_height">@dimen/list_icon</item>
+        <item name="android:tint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="ListItemTrailingIcon" parent="Widget.Material3.ImageView.ListItem.TrailingIcon">
+        <item name="android:layout_width">@dimen/list_icon</item>
+        <item name="android:layout_height">@dimen/list_icon</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:tint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="ListItemTextGroup">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">@dimen/list_text_gap</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="ListItemLabel" parent="Widget.Material3.TextView.ListItem.LabelText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/ListLabelText</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="ListItemSupportingText" parent="Widget.Material3.TextView.ListItem.SupportingText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/ListSupportingText</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="ToolbarIcon" parent="Widget.Material3Expressive.Button.IconButton.Standard">
+        <item name="iconTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="RegionAction" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginHorizontal">3dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">4dp</item>
+        <item name="android:paddingVertical">14dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="iconGravity">top</item>
+        <item name="iconPadding">6dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.TextGrab.Small</item>
+        <item name="backgroundTint">?attr/colorSurfaceContainerHigh</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+        <item name="rippleColor">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="AboutReleaseItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">7dp</item>
+        <item name="android:lineSpacingExtra">5dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="AboutAvatar">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_circle</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="AboutBadge">
+        <item name="android:layout_width">32dp</item>
+        <item name="android:layout_height">32dp</item>
+        <item name="android:background">@drawable/bg_circle</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
