@@ -1,0 +1,90 @@
+--------- beginning of main
+12-08 04:48:02.918 D/TextGrab(16355): BigBang: capture start
+12-08 04:48:04.933 D/TextGrab(16355): BigBang: capture done bitmap=false nullxnull
+12-08 04:53:54.903 D/TextGrab(17664): BigBang: capture start
+12-08 04:53:54.956 D/TextGrab(17664): BigBang: capture done bitmap=true 1080x2376
+12-08 04:53:56.676 D/TextGrab(17664): BigBang: ocr done reading=true words=28
+12-08 04:53:56.705 D/TextGrab(17664): BigBang: preview shown
+12-08 04:54:10.177 D/TextGrab(17664): BigBang: capture start
+12-08 04:54:10.221 D/TextGrab(17664): BigBang: capture done bitmap=true 1080x2376
+12-08 04:54:11.494 D/TextGrab(17664): BigBang: ocr done reading=true words=27
+12-08 04:54:11.519 D/TextGrab(17664): BigBang: preview shown
+12-08 04:54:27.778 D/TextGrab(17664): BigBang: capture start
+12-08 04:54:27.822 D/TextGrab(17664): BigBang: capture done bitmap=true 1080x2376
+12-08 04:54:29.459 D/TextGrab(17664): BigBang: ocr done reading=true words=27
+12-08 04:54:29.489 D/TextGrab(17664): BigBang: preview shown
+12-08 04:57:58.894 D/TextGrab(19957): BigBang: capture start
+12-08 04:57:58.956 D/TextGrab(19957): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 04:57:58.956 D/TextGrab(19957): Capture: mid pixels=[-15263718, -15263718, -15263718]
+12-08 04:57:58.957 D/TextGrab(19957): BigBang: capture done bitmap=true 1080x2376
+12-08 04:58:00.702 D/TextGrab(19957): BigBang: ocr done reading=true words=27
+12-08 04:58:00.719 D/TextGrab(19957): BigBang: preview shown
+12-08 05:01:35.347 D/TextGrab(21330): BigBang: capture start
+12-08 05:01:35.407 D/TextGrab(21330): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:01:35.407 D/TextGrab(21330): Capture: mid pixels=[-15263718, -15263718, -15263718]
+12-08 05:01:35.408 D/TextGrab(21330): BigBang: capture done bitmap=true 1080x2376
+12-08 05:01:37.243 D/TextGrab(21330): BigBang: ocr done reading=true words=27
+12-08 05:01:37.263 D/TextGrab(21330): BigBang: preview shown
+12-08 05:06:19.450 D/TextGrab(22960): BigBang: capture start
+12-08 05:06:19.527 D/TextGrab(22960): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:06:19.527 D/TextGrab(22960): Capture: mid pixels=[-15263718, -15263718, -15263718]
+12-08 05:06:19.528 D/TextGrab(22960): BigBang: capture done bitmap=true 1080x2376
+12-08 05:06:21.184 D/TextGrab(22960): BigBang: ocr done reading=true words=26
+12-08 05:06:21.204 D/TextGrab(22960): BigBang: preview shown
+12-08 05:06:29.205 D/TextGrab(22960): BigBang: capture start
+12-08 05:06:29.246 D/TextGrab(22960): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:06:29.246 D/TextGrab(22960): Capture: mid pixels=[-15263718, -15263718, -15263718]
+12-08 05:06:29.247 D/TextGrab(22960): BigBang: capture done bitmap=true 1080x2376
+12-08 05:06:30.976 D/TextGrab(22960): BigBang: ocr done reading=true words=26
+12-08 05:06:31.002 D/TextGrab(22960): BigBang: preview shown
+12-08 05:06:52.438 D/TextGrab(22960): BigBang: capture start
+12-08 05:06:52.483 D/TextGrab(22960): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:06:52.483 D/TextGrab(22960): Capture: mid pixels=[-1578517, -15263718, -15263718]
+12-08 05:06:52.483 D/TextGrab(22960): BigBang: capture done bitmap=true 1080x2376
+12-08 05:06:54.043 D/TextGrab(22960): BigBang: ocr done reading=true words=30
+12-08 05:06:54.060 D/TextGrab(22960): BigBang: preview shown
+12-08 05:07:34.830 D/TextGrab(22960): BigBang: capture start
+12-08 05:07:34.870 D/TextGrab(22960): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:07:34.870 D/TextGrab(22960): Capture: mid pixels=[-1578517, -15263718, -15263718]
+12-08 05:07:34.871 D/TextGrab(22960): BigBang: capture done bitmap=true 1080x2376
+12-08 05:07:36.562 D/TextGrab(22960): BigBang: ocr done reading=true words=29
+12-08 05:07:36.586 D/TextGrab(22960): BigBang: preview shown
+12-08 05:11:30.050 D/TextGrab(31726): BigBang: capture start
+12-08 05:11:32.056 D/TextGrab(31726): BigBang: capture done bitmap=false nullxnull
+12-08 05:11:34.077 D/TextGrab(31726): BigBang: capture start
+12-08 05:11:36.083 D/TextGrab(31726): BigBang: capture done bitmap=false nullxnull
+12-08 05:12:27.256 D/TextGrab(31726): BigBang: capture start
+12-08 05:12:27.295 D/TextGrab(31726): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:12:27.296 D/TextGrab(31726): Capture: mid pixels=[-328966, -328966, -328966]
+12-08 05:12:27.296 D/TextGrab(31726): BigBang: capture done bitmap=true 1080x2376
+12-08 05:12:28.967 D/TextGrab(31726): BigBang: ocr done reading=true words=21
+12-08 05:12:28.990 D/TextGrab(31726): BigBang: preview shown
+12-08 05:13:02.980 D/TextGrab(  759): BigBang: capture start
+12-08 05:13:03.032 D/TextGrab(  759): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:13:03.032 D/TextGrab(  759): Capture: mid pixels=[-328966, -328966, -328966]
+12-08 05:13:03.033 D/TextGrab(  759): BigBang: capture done bitmap=true 1080x2376
+12-08 05:13:04.958 D/TextGrab(  759): BigBang: ocr done reading=true words=27
+12-08 05:13:04.988 D/TextGrab(  759): BigBang: preview shown
+12-08 05:20:28.326 D/TextGrab(10968): BigBang: capture start
+12-08 05:20:30.336 D/TextGrab(10968): BigBang: capture done bitmap=false nullxnull
+12-08 05:21:56.077 D/TextGrab(10968): BigBang: capture start
+12-08 05:21:56.118 D/TextGrab(10968): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:21:56.118 D/TextGrab(10968): Capture: mid pixels=[-15263718, -15263718, -15263718]
+12-08 05:21:56.119 D/TextGrab(10968): BigBang: capture done bitmap=true 1080x2376
+12-08 05:21:56.120 D/TextGrab(10968): BigBang: nodeTexts=0
+12-08 05:21:57.874 D/TextGrab(10968): BigBang: ocr done reading=true words=23
+12-08 05:21:57.890 D/TextGrab(10968): BigBang: preview shown paragraphs=10
+12-08 05:22:13.475 D/TextGrab(10968): BigBang: capture start
+12-08 05:22:13.502 D/TextGrab(10968): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:22:13.503 D/TextGrab(10968): Capture: mid pixels=[-328966, -328966, -328966]
+12-08 05:22:13.504 D/TextGrab(10968): BigBang: capture done bitmap=true 1080x2376
+12-08 05:22:13.504 D/TextGrab(10968): BigBang: nodeTexts=0
+12-08 05:22:15.381 D/TextGrab(10968): BigBang: ocr done reading=true words=26
+12-08 05:22:15.399 D/TextGrab(10968): BigBang: preview shown paragraphs=2
+12-08 05:23:22.940 D/TextGrab(10968): BigBang: capture start
+12-08 05:23:22.977 D/TextGrab(10968): Capture: ok=true size=1080x2376 format=1 colorSpace=sRGB IEC61966-2.1 (id=0, model=RGB)
+12-08 05:23:22.977 D/TextGrab(10968): Capture: mid pixels=[-328966, -328966, -328966]
+12-08 05:23:22.977 D/TextGrab(10968): BigBang: capture done bitmap=true 1080x2376
+12-08 05:23:22.978 D/TextGrab(10968): BigBang: nodeTexts=0
+12-08 05:23:24.675 D/TextGrab(10968): BigBang: ocr done reading=true words=26
+12-08 05:23:24.694 D/TextGrab(10968): BigBang: preview shown paragraphs=2
