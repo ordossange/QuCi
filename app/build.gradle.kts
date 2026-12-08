@@ -12,8 +12,8 @@ android {
         applicationId = "com.wordgrab"
         minSdk = 26
         targetSdk = 36
-        versionCode = 30
-        versionName = "3.2.1-ordossange"
+        versionCode = 32
+        versionName = "3.2.2-ordossange"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

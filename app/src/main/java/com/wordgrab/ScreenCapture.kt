@@ -71,6 +71,14 @@ object ScreenCapture {
     fun captureAndOpen(context: Context, delayMs: Long = 0L): Job {
         val app = context.applicationContext
         job?.cancel()
+        // All grab entries follow the same switch: default is the original OCR
+        // result view; Big Bang is only used after the user opts in.
+        if (OrbPrefs.bigBangEnabled(app)) {
+            if (Settings.canDrawOverlays(app) && BigBangService.captureOnce(app, delayMs)) {
+                return scope.launch { Unit }.also { job = it }
+            }
+            Toast.makeText(app, R.string.big_bang_overlay_required, Toast.LENGTH_LONG).show()
+        }
         return scope.launch {
             val launcher: Context
             val bitmap: Bitmap?

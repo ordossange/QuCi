@@ -9,6 +9,7 @@ object OrbPrefs {
     private const val KEY_MODE = "ocr_mode" // "auto" | "force"
     private const val KEY_WHITELIST = "ocr_whitelist"
     private const val KEY_WHITELIST_DEFAULTS_APPLIED = "ocr_whitelist_defaults_applied"
+    private const val KEY_BIG_BANG = "big_bang_enabled"
     private const val KEY_ORB_SIZE = "orb_size_dp"
     private const val KEY_ORB_OPACITY = "orb_opacity"
     private const val KEY_ORB_SNAP = "orb_snap"
@@ -64,6 +65,16 @@ object OrbPrefs {
 
     fun setMode(context: Context, value: String) {
         prefs(context).edit().putString(KEY_MODE, value).apply()
+        notifyChanged()
+    }
+
+    // Off by default: every grab entry uses the original OCR result view until
+    // the user explicitly opts into the Big Bang word-block flow.
+    fun bigBangEnabled(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_BIG_BANG, false)
+
+    fun setBigBangEnabled(context: Context, value: Boolean) {
+        prefs(context).edit().putBoolean(KEY_BIG_BANG, value).apply()
         notifyChanged()
     }
 

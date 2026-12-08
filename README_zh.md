@@ -2,6 +2,11 @@
 
 [English](README.md) | **中文**
 
+> **个人定制版**（v3.2.x by [ordossange](https://github.com/ordossange)），基于
+> [AhmetCanArslan/TextGrab](https://github.com/AhmetCanArslan/TextGrab) 修改，
+> 新增大爆炸取词等中文本地化功能。APK 请从
+> [本仓库 Releases](https://github.com/ordossange/QuCi/releases) 下载。
+
 选中、复制、翻译安卓屏幕上的任何文字，类似 iOS 的实况文本或 Circle to
 Search。识别完全在设备本地运行，无需 Google Play 服务。
 
@@ -11,7 +16,7 @@ Search。识别完全在设备本地运行，无需 Google Play 服务。
 
 ## 安装
 
-从 [Releases](https://github.com/AhmetCanArslan/TextGrab/releases) 下载最新
+从 [Releases](https://github.com/ordossange/QuCi/releases) 下载最新
 APK。
 
 - **支持范围：** Android 8.0（Oreo）及以上——包括 Android 12/13/14/15 以及

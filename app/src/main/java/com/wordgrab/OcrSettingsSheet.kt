@@ -45,6 +45,12 @@ class OcrSettingsSheet(private val context: Context) {
         dialog.behavior.skipCollapsed = true
         dialog.behavior.state = BottomSheetBehavior.STATE_EXPANDED
 
+        val bigBangSwitch = view.findViewById<MaterialSwitch>(R.id.bigBangSwitch)
+        bigBangSwitch.isChecked = OrbPrefs.bigBangEnabled(context)
+        bigBangSwitch.setOnCheckedChangeListener { _, checked ->
+            OrbPrefs.setBigBangEnabled(context, checked)
+        }
+
         val autoRadio = view.findViewById<RadioButton>(R.id.modeAuto)
         val forceRadio = view.findViewById<RadioButton>(R.id.modeForce)
         when (OrbPrefs.mode(context)) {

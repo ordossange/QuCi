@@ -40,7 +40,9 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -97,7 +99,10 @@ class BigBangService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (intent?.action == ACTION_STOP) stopSelf()
+        when (intent?.action) {
+            ACTION_STOP -> stopSelf()
+            ACTION_CAPTURE_ONCE -> startCapture(intent.getLongExtra(EXTRA_DELAY_MS, 0L))
+        }
         return START_NOT_STICKY
     }
 
@@ -390,12 +395,13 @@ class BigBangService : Service() {
         orbMenu = null
     }
 
-    private fun startCapture() {
+    private fun startCapture(delayMs: Long = 0L) {
         if (job?.isActive == true) return
         state = STATE_WORKING
         startSpin()
         job = scope.launch {
             try {
+                if (delayMs > 0) delay(delayMs)
                 android.util.Log.d("TextGrab", "BigBang: capture start")
                 val bitmap = captureScreen()
                 android.util.Log.d(
@@ -405,6 +411,10 @@ class BigBangService : Service() {
                 )
                 if (bitmap == null) {
                     setIdle()
+                    return@launch
+                }
+                if (!OrbPrefs.bigBangEnabled(this@BigBangService)) {
+                    openOriginalOcr(bitmap)
                     return@launch
                 }
                 // Prefer exact text from the accessibility node tree (natural order,
@@ -468,6 +478,23 @@ class BigBangService : Service() {
                 setIdle()
             }
         }
+    }
+
+    // With the Big Bang switch off, the orb still grabs the screen but hands the
+    // bitmap to the original OCR result view instead of the word-block preview.
+    private fun openOriginalOcr(bitmap: Bitmap) {
+        val reading = scope.async(Dispatchers.Main) { OcrEngine.read(bitmap) }
+        CaptureHolder.put(CaptureHolder.Capture(bitmap, reading))
+        val intent = Intent(this, CaptureViewerActivity::class.java)
+            .putExtra(MainActivity.EXTRA_CAPTURED_SCREEN, true)
+            .addFlags(
+                Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or
+                    Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_NO_ANIMATION
+            )
+        runCatching { startActivity(intent) }.onFailure {
+            CaptureHolder.take()?.reading?.cancel()
+        }
+        setIdle()
     }
 
     // Paragraph grouping lives in BigBangOcr so BigBangActivity can reuse it for
@@ -666,6 +693,8 @@ class BigBangService : Service() {
         private const val CHANNEL = "big_bang"
         private const val NOTIFICATION_ID = 3
         private const val ACTION_STOP = "com.wordgrab.action.STOP_BIG_BANG"
+        private const val ACTION_CAPTURE_ONCE = "com.wordgrab.action.BIG_BANG_CAPTURE_ONCE"
+        private const val EXTRA_DELAY_MS = "com.wordgrab.extra.CAPTURE_DELAY_MS"
         private const val CAPTURE_CONNECT_MS = 2_000L
         private const val SPIN_MS = 900L
         private const val LONG_PRESS_CLOSE_MS = 700L
@@ -683,5 +712,17 @@ class BigBangService : Service() {
                 )
             }
         }
+
+        // Used by the tile / assistant / ADB capture entries when the Big Bang
+        // switch is on. Returns false so the caller can fall back to plain OCR.
+        fun captureOnce(context: Context, delayMs: Long = 0L): Boolean = runCatching {
+            ContextCompat.startForegroundService(
+                context,
+                Intent(context, BigBangService::class.java)
+                    .setAction(ACTION_CAPTURE_ONCE)
+                    .putExtra(EXTRA_DELAY_MS, delayMs)
+            )
+            true
+        }.getOrDefault(false)
     }
 }

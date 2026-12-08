@@ -64,6 +64,9 @@
     <string name="big_bang_clear">清空</string>
     <string name="big_bang_select_all">全选</string>
     <string name="big_bang_invert">反选</string>
+    <string name="big_bang_switch">使用大爆炸取词</string>
+    <string name="big_bang_switch_hint">关闭：使用原作者 OCR 识别和词级选择；开启：所有取词入口都改用大爆炸词块。</string>
+    <string name="big_bang_overlay_required">大爆炸取词未能启动，已改用原作者 OCR</string>
     <string name="ocr_settings_title">识别设置</string>
     <string name="ocr_settings_summary">OCR 白名单与悬浮球外观</string>
     <string name="ocr_mode_auto">智能模式（推荐）：优先控件文字，缺失时 OCR</string>

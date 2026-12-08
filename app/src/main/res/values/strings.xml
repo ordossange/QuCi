@@ -65,6 +65,9 @@
     <string name="big_bang_clear">Clear</string>
     <string name="big_bang_select_all">Select all</string>
     <string name="big_bang_invert">Invert</string>
+    <string name="big_bang_switch">Use Big Bang for text grab</string>
+    <string name="big_bang_switch_hint">Off: original OCR with word-level selection. On: every grab entry uses Big Bang word blocks.</string>
+    <string name="big_bang_overlay_required">Could not start Big Bang grab; using the original OCR instead</string>
     <string name="ocr_settings_title">Recognition settings</string>
     <string name="ocr_settings_summary">OCR whitelist and floating orb appearance</string>
     <string name="ocr_mode_auto">Smart mode (recommended): node text first, then OCR</string>

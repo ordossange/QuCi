@@ -2,6 +2,11 @@
 
 **English** | [中文](README_zh.md)
 
+> **个人定制版**（v3.2.x by [ordossange](https://github.com/ordossange)），基于
+> [AhmetCanArslan/TextGrab](https://github.com/AhmetCanArslan/TextGrab) 修改，
+> 新增大爆炸取词等中文本地化功能。APK 请从
+> [本仓库 Releases](https://github.com/ordossange/QuCi/releases) 下载。
+
 Select, copy and translate the text of anything on your Android screen, like
 iOS Live Text or Circle to Search. Recognition runs on your device and needs
 no Google Play services.
@@ -13,7 +18,7 @@ no Google Play services.
 ## Install
 
 Download the latest APK from
-[Releases](https://github.com/AhmetCanArslan/TextGrab/releases).
+[Releases](https://github.com/ordossange/QuCi/releases).
 
 - **Supported:** Android 8.0 (Oreo) and newer — including Android 12/13/14/15
   and above; the app targets the latest Android version.
