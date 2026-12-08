@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intent_extract_text">提取文字</string>
+    <string name="tile_label">OCR 截屏识别</string>
+
+    <string name="home_subtitle">识别与翻译均在设备本地完成 — 不依赖 Google 服务。网络仅用于下载语言包。</string>
+    <string name="home_hint">把任意图片分享给 TextGrab，或将\"OCR 截屏识别\"磁贴添加到快捷设置：点击磁贴即可选取屏幕文字。</string>
+    <string name="pick_image">选择图片</string>
+    <string name="camera">相机</string>
+    <string name="shortcut_camera_long">用相机取字</string>
+    <string name="camera_shutter">拍照</string>
+    <string name="camera_torch">手电筒</string>
+    <string name="camera_permission_denied">需要相机权限才能拍照</string>
+    <string name="camera_failed">无法完成拍摄</string>
+    <string name="camera_exposure">曝光</string>
+
+    <string name="back">返回</string>
+    <string name="copy">复制</string>
+    <string name="copied">已复制到剪贴板</string>
+    <string name="share">分享</string>
+    <string name="select_all_short">全选</string>
+    <string name="search_web">网页搜索</string>
+    <string name="view_as_text">以文本查看</string>
+    <string name="recognized_text">识别结果</string>
+    <string name="char_count">%1$d 个字符</string>
+    <string name="qr_code">二维码</string>
+    <string name="open">打开</string>
+    <string name="translate">翻译</string>
+    <string name="translate_to">翻译为</string>
+    <string name="show_original">显示原文</string>
+    <string name="translated_from">%1$s → %2$s</string>
+    <string name="change_language">更换</string>
+    <string name="already_in_language">文本本身就是%1$s</string>
+    <string name="downloading_models">正在下载语言模型（每种语言约 30 MB，仅需一次）…</string>
+    <string name="translation_failed">翻译失败。%1$s</string>
+
+    <string name="set_as_assistant">设为助手应用</string>
+    <string name="adb_label">通过 adb 截取屏幕</string>
+    <string name="adb_copy">复制 adb 截屏命令</string>
+    <string name="adb_camera_label">通过 adb 打开相机</string>
+    <string name="adb_camera_copy">复制 adb 相机命令</string>
+    <string name="capture_failed">屏幕截取失败</string>
+
+    <string name="no_text_found">图中未发现文字</string>
+    <string name="load_failed">无法打开图片，请换一张图片后重试。</string>
+
+    <string name="home_tagline">选取、复制并翻译任意图片中的文字</string>
+    <string name="section_setup">设置</string>
+    <string name="section_translation">翻译</string>
+    <string name="section_more">提示与高级功能</string>
+    <string name="set_as_assistant_summary">通过助手手势取字</string>
+    <string name="language_packs">语言包</string>
+    <string name="live_translate">实时悬浮翻译</string>
+    <string name="live_translate_summary">悬浮球常驻屏幕，点击即可把当前画面翻译并贴回原位</string>
+    <string name="live_channel">悬浮翻译</string>
+    <string name="live_active">点击悬浮球开始或收起屏幕翻译</string>
+    <string name="big_bang">大爆炸取词</string>
+    <string name="big_bang_summary">点击悬浮球后，再点屏幕上要炸开的文字</string>
+    <string name="big_bang_channel">大爆炸取词</string>
+    <string name="big_bang_active">点击悬浮球截取当前屏幕</string>
+    <string name="big_bang_tap_hint">点一下要炸开的文字</string>
+    <string name="big_bang_selected_empty">点选词块生成内容</string>
+    <string name="big_bang_selected_label">当前已选词：</string>
+    <string name="big_bang_clear">清空</string>
+    <string name="big_bang_select_all">全选</string>
+    <string name="big_bang_invert">反选</string>
+    <string name="ocr_settings_title">识别设置</string>
+    <string name="ocr_settings_summary">OCR 白名单与悬浮球外观</string>
+    <string name="ocr_mode_auto">智能模式（推荐）：优先控件文字，缺失时 OCR</string>
+    <string name="ocr_mode_force">总是全屏 OCR</string>
+    <string name="orb_appearance">悬浮球外观</string>
+    <string name="orb_size">大小</string>
+    <string name="orb_opacity">透明度</string>
+    <string name="orb_snap">拖动后自动贴边</string>
+    <string name="ocr_whitelist_apps">强制全屏 OCR 的应用</string>
+    <string name="ocr_app_search_hint">搜索应用</string>
+    <string name="ocr_whitelist_empty">没有匹配的应用</string>
+    <string name="capture_source">截屏来源</string>
+    <string name="shizuku_switch">使用 Shizuku 截屏</string>
+    <string name="shizuku_status_ready">Shizuku：可用</string>
+    <string name="shizuku_status_no_permission">Shizuku：未授权，再点一次开关申请权限</string>
+    <string name="shizuku_status_no_shizuku">Shizuku：未安装或未运行</string>
+    <string name="shizuku_hint">Shizuku 仅替代截屏。读取屏幕文字仍需无障碍服务，但服务失效时大爆炸会退化为纯 OCR 取词。</string>
+    <string name="orb_onehand">单手优化（贴边固定到习惯侧）</string>
+    <string name="orb_hand">停靠侧</string>
+    <string name="orb_hand_left">左侧</string>
+    <string name="orb_hand_right">右侧</string>
+    <string name="orb_lock_height">锁定高度（贴边时吸附到固定高度）</string>
+    <string name="orb_height">固定高度（屏幕的 %1$d%%）</string>
+    <string name="orb_angle">触发角度阈值：%1$d°</string>
+    <string name="orb_angle_hint">拖动悬浮球松手时，滑动方向与水平夹角达到该角度即直接触发取词；0° 为关闭。</string>
+    <string name="bubble_close_hint">长按悬浮球打开菜单</string>
+    <string name="bubble_closed">悬浮球已关闭</string>
+    <string name="orb_menu_home">返回主界面</string>
+    <string name="orb_menu_close">关闭悬浮球</string>
+    <string name="ocr_timed_out">文字识别超时</string>
+    <string name="big_bang_failed">大爆炸取词失败：%1$s</string>
+    <string name="language_packs_summary">已安装 %1$d 个 · 支持离线</string>
+    <string name="language_packs_hint">每个语言包约 30 MB，安装后即可离线使用。点击语言即可翻译成该语言。</string>
+    <string name="language_downloaded">已安装</string>
+    <string name="language_not_downloaded">未安装 · 约 30 MB</string>
+    <string name="language_built_in">内置</string>
+    <string name="language_downloading">正在下载…</string>
+    <string name="language_download">下载</string>
+    <string name="language_delete">删除</string>
+    <string name="language_delete_confirm">确定删除%1$s语言包吗？</string>
+    <string name="language_download_failed">下载失败，请检查网络后重试。</string>
+
+    <string name="engine_title">翻译引擎</string>
+    <string name="engine_hint">选择由谁来翻译。内置引擎在本机运行；其他引擎会把识别到的文本发送到你用自己 API 密钥配置的服务。</string>
+    <string name="engine_on_device">设备端（ML Kit）</string>
+    <string name="engine_on_device_summary">免费、私密、可离线。逐句翻译，效果可能不如云端引擎。</string>
+    <string name="engine_deepl">DeepL</string>
+    <string name="engine_deepl_summary">用词自然，擅长欧洲语言。需要 DeepL API 密钥。</string>
+    <string name="engine_google">Google 云端翻译</string>
+    <string name="engine_google_summary">支持语言最广。需要 Google Cloud API 密钥。</string>
+    <string name="engine_openai">LLM（自定义 / OpenAI 兼容）</string>
+    <string name="engine_openai_summary">整屏一次性翻译，用词保持一致。支持 OpenAI、Gemini、DeepSeek、OpenRouter、Groq、Mistral、Together、本地 Ollama 或 LM Studio — 或任意你填写的端点。</string>
+    <string name="engine_anthropic">Claude（Anthropic）</string>
+    <string name="engine_anthropic_summary">整屏一次性翻译；擅长界面文案和短标签。</string>
+    <string name="engine_offline">支持离线</string>
+    <string name="engine_configured">已就绪</string>
+    <string name="engine_not_configured">需要 API 密钥</string>
+    <string name="engine_configure">配置</string>
+    <string name="engine_key">API 密钥</string>
+    <string name="engine_model">模型</string>
+    <string name="engine_endpoint">API 端点</string>
+    <string name="engine_endpoint_auto">根据密钥自动选择</string>
+    <string name="engine_test">测试</string>
+    <string name="engine_testing">正在测试…</string>
+    <string name="engine_test_ok">可用：%1$s</string>
+    <string name="engine_test_failed">测试失败：%1$s</string>
+    <string name="engine_save">保存</string>
+    <string name="engine_clear">移除</string>
+    <string name="engine_privacy">你翻译的文本会离开本机，发送到上述服务。</string>
+    <string name="engine_needs_key">%1$s 需要 API 密钥。请在\"翻译引擎\"中设置。</string>
+    <string name="engine_key_help_deepl">在 deepl.com/pro-api 创建密钥 — 免费额度为每月 50 万字符。免费密钥以\":fx\"结尾。</string>
+    <string name="engine_key_help_google">在 Google Cloud 中启用 Cloud Translation API 并创建 API 密钥。按字符计费。</string>
+    <string name="engine_key_help_openai">兼容任何支持 OpenAI /chat/completions 接口的服务。点击预设或自行填写端点和模型名。本机运行的服务（Ollama、LM Studio）无需密钥。</string>
+    <string name="engine_key_help_anthropic">在 console.anthropic.com 创建密钥。翻译使用小型快速模型即可。</string>
+    <string name="engine_row_summary_cloud">%1$s · 你的 API 密钥</string>
+    <string name="a11y_setup">开启屏幕捕获</string>
+    <string name="a11y_setup_summary">在无障碍设置中启用 TextGrab，磁贴才能截取屏幕</string>
+    <string name="a11y_label">TextGrab 屏幕捕获</string>
+    <string name="a11y_description">点击磁贴或使用助手手势时截取屏幕，并保持 TextGrab 运行使截屏即时打开。它不接收无障碍事件，不读取窗口内容，也不监听你的输入。</string>
+    <string name="a11y_not_ready">屏幕截取未开启：请在系统「无障碍」设置中开启取词的截屏服务</string>
+    <string name="projection_channel">屏幕捕获</string>
+    <string name="projection_active">屏幕捕获已就绪</string>
+    <string name="projection_active_summary">点击磁贴即可读取屏幕上的文字</string>
+    <string name="projection_stop">停止</string>
+    <string name="region_search_text">搜索文本</string>
+    <string name="region_search_image">用 %1$s 搜索</string>
+    <string name="region_search_image_any">以图搜索</string>
+    <string name="save">保存</string>
+    <string name="region_saved">已保存到\"图片\"</string>
+    <string name="region_save_failed">无法保存图片</string>
+    <string name="section_about">关于作者与开发者</string>
+    <string name="about_summary">作者信息、发行历史与开源许可</string>
+    <string name="about">关于 TextGrab</string>
+    <string name="about_subtitle">作者信息、发行历史与开源许可</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_original_author">原作者</string>
+    <string name="about_original_name">Ahmet Can Arslan</string>
+    <string name="about_original_handle">GitHub：AhmetCanArslan</string>
+    <string name="about_original_note">本项目基于 notune/TextGrab（作者 Noah）分支开发</string>
+    <string name="about_developer">开发者</string>
+    <string name="about_developer_name">ordossange</string>
+    <string name="about_developer_handle">当前本地版本维护者</string>
+    <string name="about_developer_note">负责中文适配、功能扩展与本地发行</string>
+    <string name="about_release_history">发行历史</string>
+    <string name="about_my_release">本地发行版 · 3.2.1-ordossange（2026-12-08）</string>
+    <string-array name="about_my_changes">
+        <item>大爆炸词块页交互重做：点按选中手指位置的词，拖动跨行连续选择，新增反选/全选/清空按钮，快速上下轻扫「炸了又炸」切换相邻段落。</item>
+        <item>大爆炸取词优先读取无障碍控件树的精确文本（顺序正确、零识别错误），图片内容再回退 OCR 识别；长段落按 OCR 行几何做行级切分。</item>
+        <item>悬浮球新增长按菜单（返回主界面 / 关闭悬浮球），并加白色描边提升可见度。</item>
+        <item>所有复制操作统一弹出「已复制」提示，覆盖 Android 13+ 系统剪贴板浮层不可靠的情况。</item>
+        <item>相机拍照取词和相册选图查看后按返回键现在回到主界面，不再直接退出应用。</item>
+        <item>关于页新增致谢名单，列出原作者与「大爆炸」交互概念来源。</item>
+        <item>预览遮罩减淡，深色模式下截图文字清晰可读；识别超时与失败会给出明确提示。</item>
+        <item>应用更名为「取词」。</item>
+        <item>重新设计启动图标：以开发者名字 ordossange 的首字母 O 为原型，绘制成放大镜取词造型，配渐变背景。</item>
+        <item>版本号从 3.2 改为 3.2.1-ordossange，明确区分本地发行版与原作者 3.2 版本。</item>
+        <item>新增大爆炸取词：主界面入口启动悬浮球，悬浮球截屏后点击目标文字即可炸开。</item>
+        <item>接入 jieba 中文分词：截取文字后按词块拆分，支持点选组合。</item>
+        <item>新增关于作者与开发者页面：集中展示原作者、开发者、发行历史、开源许可和双方功能对比。</item>
+        <item>全界面改为 iOS 风格：蓝色强调色、分组圆角卡片、统一按钮与标题样式，并完整适配深色模式。</item>
+        <item>移除首页“支持作者/捐赠”入口：不再显示打赏按钮，也不再跳转到外部捐赠页面。</item>
+        <item>新增实时悬浮翻译：悬浮球常驻屏幕，点击即可截取当前画面、翻译并贴回原位。</item>
+        <item>补充悬浮窗权限引导：首页新增入口，直接跳转到系统悬浮窗权限设置，保证悬浮球可用。</item>
+        <item>新增完整中文界面：新增中文（zh-CN）全量文案，覆盖首页、取词、翻译、设置、错误提示和无障碍说明。</item>
+        <item>中文语言包筛选：在构建配置中加入中文（zh-CN）资源，确保中文文案随 APK 一起打包。</item>
+        <item>优化选区显示：选区蒙层支持透明度与动画，选中文本更清晰，长按拖动更顺手。</item>
+        <item>本地化错误提示：翻译引擎、图片加载、语言包下载等失败信息改为可读文案，不再直接暴露英文异常。</item>
+        <item>统一网络与翻译错误处理：非 2xx 响应给出明确提示，避免空结果和模糊报错。</item>
+        <item>语言名称按系统语言显示：语言列表不再固定英文名称，跟随当前系统语言展示。</item>
+        <item>修复翻译引擎测试提示：测试失败时显示统一、友好的错误信息。</item>
+    </string-array>
+    <string name="about_original_release">原作者版本 · 3.2</string>
+    <string-array name="about_original_features">
+        <item>屏幕截图 OCR：通过快捷磁贴或长按 Home 的助手手势截取屏幕，识别过程完全在设备端完成。</item>
+        <item>图片取字：支持把图片分享到 TextGrab，或从相册选择图片后识别文字。</item>
+        <item>相机取字：应用内相机拍照识别，支持闪光灯、曝光调节和点击对焦。</item>
+        <item>就地翻译：内置 ML Kit 本地翻译，并支持 DeepL、Google Cloud、OpenAI 兼容 LLM、Claude 云引擎。</item>
+        <item>多语言识别：支持拉丁字母、中文、日文、韩文、阿拉伯文和西里尔文；阿拉伯文与西里尔文使用 Tesseract。</item>
+        <item>二维码识别：自动圈出图片中的二维码，可读取、复制、打开或搜索其内容。</item>
+        <item>区域截取与保存：框选画面区域，可保存、分享，或交给指定应用搜索。</item>
+        <item>文本选择与操作：点按或长按拖动选词，支持复制、分享和搜索。</item>
+        <item>快捷入口：长按应用图标可直接进入相机；快速设置磁贴可一键截屏取字。</item>
+        <item>隐私与无广告：识别默认在设备端完成；截图不保存，除非主动保存区域；不依赖 Google Play 服务。</item>
+    </string-array>
+    <string name="about_license">许可信息</string>
+    <string name="about_source">项目源码</string>
+    <string name="about_history">发行历史</string>
+    <string name="about_feedback">问题反馈</string>
+    <string name="about_credits">致谢名单</string>
+    <string-array name="about_credits_list">
+        <item>原作者：AhmetCanArslan|TextGrab 上游项目作者。</item>
+        <item>共同作者：Noah (notune)|上游项目共同版权人。</item>
+        <item>罗永浩与锤子科技|「大爆炸」交互概念的提出者（Smartisan OS 及其开源 BigBang 项目）。</item>
+        <item>Nova Text（CashewTeam/BigBang_NovaText）|社区 BigBang 重构版，词块交互与 OCR 思路的主要参考。</item>
+        <item>「炸了又炸」连续取词|灵感来自 Smartisan 大爆炸的连续炸开交互。</item>
+        <item>小布识屏|OPPO 小布助手的识屏取词体验参考。</item>
+        <item>全局复制（Universal Copy 类应用）|跨应用复制屏幕文字的思路参考。</item>
+        <item>屏幕文字复制类应用|一键提取整屏文字的功能参考。</item>
+    </string-array>
+    <string name="about_license_message">TextGrab 使用 MIT 许可证。版权归 Noah (notune) 与 AhmetCanArslan 所有。内置的 ML Kit SDK 与模型为 Google 专有软件，按 ML Kit 服务条款使用。</string>
+    <string name="about_close">关闭</string>
+    <string name="about_footer">Copyright © 2026 Ahmet Can Arslan · ordossange</string>
+    <string name="color_tap_to_copy">点击复制</string>
+    <string name="onboarding_title">开始使用</string>
+    <string name="onboarding_message">取词功能需要两个权限：\n\n1. 无障碍服务——读取屏幕上的文字；\n2. 悬浮窗——显示取词悬浮球。\n\n建议现在分别前往对应设置界面开启。</string>
+    <string name="onboarding_a11y">开启无障碍权限</string>
+    <string name="onboarding_overlay">开启悬浮窗权限</string>
+    <string name="onboarding_later">稍后再说</string>
+    <string name="big_bang_rerun">重新识别屏幕文字</string>
+    <string name="big_bang_rerunning">正在重新识别…</string>
+    <string name="big_bang_rerun_done">重新识别完成：%1$d 个段落</string>
+    <string name="big_bang_rerun_failed">重新识别失败</string>
+    <string name="color_pick">选取颜色</string>
+    <string name="error_unknown">未知错误</string>
+    <string name="error_network">网络错误，请检查网络连接后重试。</string>
+    <string name="error_invalid_endpoint">API 端点无效：%1$s</string>
+    <string name="error_http_400">请求被拒绝</string>
+    <string name="error_http_401">API 密钥被拒绝</string>
+    <string name="error_http_404">端点不存在</string>
+    <string name="error_http_413">单次请求的文本过长</string>
+    <string name="error_http_429">已达到请求频率限制或配额上限</string>
+    <string name="error_http_456">翻译配额已用尽</string>
+    <string name="error_http_5xx">服务暂时不可用</string>
+    <string name="error_http">%1$s（%2$d）</string>
+    <string name="error_deepl_no_translation">DeepL 未返回翻译结果</string>
+    <string name="error_google_no_translation">Google 翻译服务未返回翻译结果</string>
+    <string name="error_deepl_target">DeepL 不支持翻译为%1$s</string>
+    <string name="error_empty_answer">模型返回了空结果，请稍后重试。</string>
+    <string name="error_image_open">无法打开图片</string>
+    <string name="error_image_decode">图片无法解码</string>
+</resources>
